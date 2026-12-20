@@ -1,0 +1,1688 @@
+{
+  "users": [
+    {
+      "id": "u-4d7fe7cd-6989-4f41-b266-95403c8cdd7c",
+      "nickname": "测试",
+      "openid": "dev:测试",
+      "createdAt": 1797750752409,
+      "lastLoginAt": 1797750752409
+    },
+    {
+      "id": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+      "nickname": "张老师",
+      "openid": "dev:张老师",
+      "createdAt": 1797750789986,
+      "lastLoginAt": 1797751566209
+    },
+    {
+      "id": "u-f480ed8c-408b-4651-a555-ed285838600d",
+      "nickname": "帅哥",
+      "openid": "dev:帅哥",
+      "createdAt": 1797754517533,
+      "lastLoginAt": 1797754517533
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+      "title": "未命名 · 12-20 15:13",
+      "version": "family",
+      "status": "waiting",
+      "ownerId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+      "inviteCode": "YLYUW6",
+      "createdAt": 1797750791985,
+      "updatedAt": 1797751633141,
+      "note": "",
+      "seq": 17,
+      "members": [
+        {
+          "userId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "nickname": "张老师",
+          "role": "counselor",
+          "isOwner": true,
+          "joinedAt": 1797750791985
+        }
+      ],
+      "pieces": [
+        {
+          "id": "p-b05b8b3a-5687-4c29-976a-31e9111f329a",
+          "catalogId": "family:20",
+          "x": -10.314494093263303,
+          "z": -2.9845413378544805,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751572822,
+          "lastSeq": 1
+        },
+        {
+          "id": "p-736ffc43-c831-468f-a775-266ff574d4de",
+          "catalogId": "family:08",
+          "x": -6.981180025577812,
+          "z": -3.4517379477577776,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751574769,
+          "lastSeq": 2
+        },
+        {
+          "id": "p-62683e76-72bf-4826-ab08-c39cb14e0658",
+          "catalogId": "family:04",
+          "x": 8.369238482726272,
+          "z": -6.623552511705952,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751575939,
+          "lastSeq": 3
+        },
+        {
+          "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+          "catalogId": "family:07",
+          "x": 13.444885269085567,
+          "z": 10.556243672908835,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751578035,
+          "lastSeq": 8
+        },
+        {
+          "id": "p-e12fdeb6-5e02-416a-b5e6-2386e57b691e",
+          "catalogId": "family:30",
+          "x": -13.328124827656245,
+          "z": 9.785660879993124,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751585869,
+          "lastSeq": 6
+        },
+        {
+          "id": "p-09f92bd3-c070-4c53-89d5-1f64043d2f2b",
+          "catalogId": "family:05",
+          "x": -16.288503768249406,
+          "z": -21.302688859421977,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751588550,
+          "lastSeq": 7
+        },
+        {
+          "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+          "catalogId": "teen:03:green",
+          "x": 5.145044366857052,
+          "z": -3.6012317718785845,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751614500,
+          "lastSeq": 11
+        },
+        {
+          "id": "p-2c001200-589c-4763-a1ef-0281f7416dc3",
+          "catalogId": "teen:01:green",
+          "x": -3.116203827291976,
+          "z": -15.30944912334791,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751621101,
+          "lastSeq": 12
+        },
+        {
+          "id": "p-f03731ac-ca52-4104-beb2-a53199bae422",
+          "catalogId": "teen:04:green",
+          "x": 0.0011612608227036247,
+          "z": -2.357894576159424,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751622850,
+          "lastSeq": 13
+        },
+        {
+          "id": "p-76710992-e860-43f6-84f6-efd75d5bc828",
+          "catalogId": "teen:02:red",
+          "x": -0.4122986203411063,
+          "z": 4.938106784461052,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751624867,
+          "lastSeq": 14
+        },
+        {
+          "id": "p-0dd6fbda-f86c-4c96-b428-076aac426eff",
+          "catalogId": "teen:14:red",
+          "x": 3.55495250331492,
+          "z": 9.147562552249177,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751627278,
+          "lastSeq": 15
+        },
+        {
+          "id": "p-18263de4-034a-4be5-880e-fde6f73da70b",
+          "catalogId": "teen:04:blue",
+          "x": -2.4075237010684125,
+          "z": 10.842740215242678,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751630301,
+          "lastSeq": 16
+        },
+        {
+          "id": "p-fb8209bb-9056-46a7-bb4e-8b0942255e98",
+          "catalogId": "teen:18:blue",
+          "x": -0.35222591582087137,
+          "z": 7.641546954663955,
+          "rotation": 0,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "createdAt": 1797751633141,
+          "lastSeq": 17
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751572822,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-b05b8b3a-5687-4c29-976a-31e9111f329a",
+          "payload": {
+            "catalogId": "family:20",
+            "x": -10.314494093263303,
+            "z": -2.9845413378544805,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 2,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751574769,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-736ffc43-c831-468f-a775-266ff574d4de",
+          "payload": {
+            "catalogId": "family:08",
+            "x": -6.981180025577812,
+            "z": -3.4517379477577776,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 3,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751575939,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-62683e76-72bf-4826-ab08-c39cb14e0658",
+          "payload": {
+            "catalogId": "family:04",
+            "x": 8.369238482726272,
+            "z": -6.623552511705952,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 4,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751578035,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+          "payload": {
+            "catalogId": "family:07",
+            "x": 22.3720734746727,
+            "z": 4.620270586609763,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 5,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751580026,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+          "payload": {
+            "before": {
+              "x": 22.3720734746727,
+              "z": 4.620270586609763
+            },
+            "after": {
+              "x": 0.923165041847079,
+              "z": -1.9503201892779316
+            }
+          }
+        },
+        {
+          "seq": 6,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751585869,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-e12fdeb6-5e02-416a-b5e6-2386e57b691e",
+          "payload": {
+            "catalogId": "family:30",
+            "x": -13.328124827656245,
+            "z": 9.785660879993124,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 7,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751588550,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-09f92bd3-c070-4c53-89d5-1f64043d2f2b",
+          "payload": {
+            "catalogId": "family:05",
+            "x": -16.288503768249406,
+            "z": -21.302688859421977,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 8,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751607684,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+          "payload": {
+            "before": {
+              "x": 0.923165041847079,
+              "z": -1.9503201892779316
+            },
+            "after": {
+              "x": 13.444885269085567,
+              "z": 10.556243672908835
+            }
+          }
+        },
+        {
+          "seq": 9,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751614500,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+          "payload": {
+            "catalogId": "teen:03:green",
+            "x": -4.298425222117174,
+            "z": -1.9069572899766136,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 10,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751618336,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+          "payload": {
+            "before": {
+              "x": -4.298425222117174,
+              "z": -1.9069572899766136
+            },
+            "after": {
+              "x": 6.034484869543939,
+              "z": -1.3282928585074032
+            }
+          }
+        },
+        {
+          "seq": 11,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751618567,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+          "payload": {
+            "before": {
+              "x": 6.034484869543939,
+              "z": -1.3282928585074032
+            },
+            "after": {
+              "x": 5.145044366857052,
+              "z": -3.6012317718785845
+            }
+          }
+        },
+        {
+          "seq": 12,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751621101,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-2c001200-589c-4763-a1ef-0281f7416dc3",
+          "payload": {
+            "catalogId": "teen:01:green",
+            "x": -3.116203827291976,
+            "z": -15.30944912334791,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 13,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751622850,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-f03731ac-ca52-4104-beb2-a53199bae422",
+          "payload": {
+            "catalogId": "teen:04:green",
+            "x": 0.0011612608227036247,
+            "z": -2.357894576159424,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 14,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751624867,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-76710992-e860-43f6-84f6-efd75d5bc828",
+          "payload": {
+            "catalogId": "teen:02:red",
+            "x": -0.4122986203411063,
+            "z": 4.938106784461052,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 15,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751627278,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-0dd6fbda-f86c-4c96-b428-076aac426eff",
+          "payload": {
+            "catalogId": "teen:14:red",
+            "x": 3.55495250331492,
+            "z": 9.147562552249177,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 16,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751630301,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-18263de4-034a-4be5-880e-fde6f73da70b",
+          "payload": {
+            "catalogId": "teen:04:blue",
+            "x": -2.4075237010684125,
+            "z": 10.842740215242678,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 17,
+          "roomId": "r-b03ebef5-bfc1-4e5f-97ec-96c5aeebd5f6",
+          "at": 1797751633141,
+          "actorId": "u-203acc6c-106d-4b98-9436-78f28cb4676a",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-fb8209bb-9056-46a7-bb4e-8b0942255e98",
+          "payload": {
+            "catalogId": "teen:18:blue",
+            "x": -0.35222591582087137,
+            "z": 7.641546954663955,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        }
+      ],
+      "undo": {
+        "u-203acc6c-106d-4b98-9436-78f28cb4676a": [
+          {
+            "seq": 1,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b05b8b3a-5687-4c29-976a-31e9111f329a",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b05b8b3a-5687-4c29-976a-31e9111f329a",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 2,
+            "inverse": {
+              "kind": "set",
+              "id": "p-736ffc43-c831-468f-a775-266ff574d4de",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-736ffc43-c831-468f-a775-266ff574d4de",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 3,
+            "inverse": {
+              "kind": "set",
+              "id": "p-62683e76-72bf-4826-ab08-c39cb14e0658",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-62683e76-72bf-4826-ab08-c39cb14e0658",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 4,
+            "inverse": {
+              "kind": "set",
+              "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "inverse": {
+              "kind": "set",
+              "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+              "patch": {
+                "x": 22.3720734746727,
+                "z": 4.620270586609763
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+              "patch": {
+                "x": 0.923165041847079,
+                "z": -1.9503201892779316
+              }
+            }
+          },
+          {
+            "seq": 6,
+            "inverse": {
+              "kind": "set",
+              "id": "p-e12fdeb6-5e02-416a-b5e6-2386e57b691e",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-e12fdeb6-5e02-416a-b5e6-2386e57b691e",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 7,
+            "inverse": {
+              "kind": "set",
+              "id": "p-09f92bd3-c070-4c53-89d5-1f64043d2f2b",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-09f92bd3-c070-4c53-89d5-1f64043d2f2b",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 8,
+            "inverse": {
+              "kind": "set",
+              "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+              "patch": {
+                "x": 0.923165041847079,
+                "z": -1.9503201892779316
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-6b2b7d9f-3492-4eed-b874-4bdde06b7898",
+              "patch": {
+                "x": 13.444885269085567,
+                "z": 10.556243672908835
+              }
+            }
+          },
+          {
+            "seq": 9,
+            "inverse": {
+              "kind": "set",
+              "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 10,
+            "inverse": {
+              "kind": "set",
+              "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+              "patch": {
+                "x": -4.298425222117174,
+                "z": -1.9069572899766136
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+              "patch": {
+                "x": 6.034484869543939,
+                "z": -1.3282928585074032
+              }
+            }
+          },
+          {
+            "seq": 11,
+            "inverse": {
+              "kind": "set",
+              "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+              "patch": {
+                "x": 6.034484869543939,
+                "z": -1.3282928585074032
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-6625ed56-a4a5-4ee0-82d5-0b3ed8f6d5f9",
+              "patch": {
+                "x": 5.145044366857052,
+                "z": -3.6012317718785845
+              }
+            }
+          },
+          {
+            "seq": 12,
+            "inverse": {
+              "kind": "set",
+              "id": "p-2c001200-589c-4763-a1ef-0281f7416dc3",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-2c001200-589c-4763-a1ef-0281f7416dc3",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 13,
+            "inverse": {
+              "kind": "set",
+              "id": "p-f03731ac-ca52-4104-beb2-a53199bae422",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-f03731ac-ca52-4104-beb2-a53199bae422",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 14,
+            "inverse": {
+              "kind": "set",
+              "id": "p-76710992-e860-43f6-84f6-efd75d5bc828",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-76710992-e860-43f6-84f6-efd75d5bc828",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 15,
+            "inverse": {
+              "kind": "set",
+              "id": "p-0dd6fbda-f86c-4c96-b428-076aac426eff",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-0dd6fbda-f86c-4c96-b428-076aac426eff",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 16,
+            "inverse": {
+              "kind": "set",
+              "id": "p-18263de4-034a-4be5-880e-fde6f73da70b",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-18263de4-034a-4be5-880e-fde6f73da70b",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 17,
+            "inverse": {
+              "kind": "set",
+              "id": "p-fb8209bb-9056-46a7-bb4e-8b0942255e98",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-fb8209bb-9056-46a7-bb4e-8b0942255e98",
+              "patch": {
+                "active": true
+              }
+            }
+          }
+        ]
+      },
+      "redo": {
+        "u-203acc6c-106d-4b98-9436-78f28cb4676a": []
+      }
+    },
+    {
+      "id": "r-4ee31795-bbc6-4e83-89b0-11abaa8e2bee",
+      "title": "未命名 · 12-20 16:15",
+      "version": "teen",
+      "status": "waiting",
+      "ownerId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+      "inviteCode": "99C533",
+      "createdAt": 1797754532970,
+      "updatedAt": 1797754532970,
+      "note": "",
+      "seq": 0,
+      "members": [
+        {
+          "userId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "nickname": "帅哥",
+          "role": "counselor",
+          "isOwner": true,
+          "joinedAt": 1797754532970
+        }
+      ],
+      "pieces": [],
+      "events": [],
+      "undo": {},
+      "redo": {}
+    },
+    {
+      "id": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+      "title": "未命名 · 12-20 16:15",
+      "version": "teen",
+      "status": "waiting",
+      "ownerId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+      "inviteCode": "2LBJFL",
+      "createdAt": 1797754553171,
+      "updatedAt": 1797754620399,
+      "note": "",
+      "seq": 22,
+      "members": [
+        {
+          "userId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "nickname": "帅哥",
+          "role": "counselor",
+          "isOwner": true,
+          "joinedAt": 1797754553171
+        }
+      ],
+      "pieces": [
+        {
+          "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "catalogId": "teen:01:red",
+          "x": -2.1561014801233287,
+          "z": -14.50206974842373,
+          "rotation": -15,
+          "scale": 1,
+          "posture": "stand",
+          "stackOn": null,
+          "active": true,
+          "createdBy": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "createdAt": 1797754562613,
+          "lastSeq": 22
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754562613,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "place",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "catalogId": "teen:01:red",
+            "x": -5.158013380569982,
+            "z": -4.440971198354617,
+            "rotation": 0,
+            "scale": 1,
+            "posture": "stand",
+            "stackOn": null
+          }
+        },
+        {
+          "seq": 2,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754571327,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "x": -5.158013380569982,
+              "z": -4.440971198354617
+            },
+            "after": {
+              "x": 1.360516589340015,
+              "z": -7.028331523292678
+            }
+          }
+        },
+        {
+          "seq": 3,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754588893,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "x": 1.360516589340015,
+              "z": -7.028331523292678
+            },
+            "after": {
+              "x": -22.89934825498029,
+              "z": 27.832753410482837
+            }
+          }
+        },
+        {
+          "seq": 4,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754597308,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "x": -22.89934825498029,
+              "z": 27.832753410482837
+            },
+            "after": {
+              "x": -26.84616699853615,
+              "z": 31.765765053271863
+            }
+          }
+        },
+        {
+          "seq": 5,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754598404,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": 0
+            },
+            "after": {
+              "rotation": -15
+            }
+          }
+        },
+        {
+          "seq": 6,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754598791,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -15
+            },
+            "after": {
+              "rotation": -15
+            }
+          }
+        },
+        {
+          "seq": 7,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754600221,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -15
+            },
+            "after": {
+              "rotation": -15
+            }
+          }
+        },
+        {
+          "seq": 8,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754600223,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -15
+            },
+            "after": {
+              "rotation": -15
+            }
+          }
+        },
+        {
+          "seq": 9,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754600226,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -15
+            },
+            "after": {
+              "rotation": -15
+            }
+          }
+        },
+        {
+          "seq": 10,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754603123,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -15
+            },
+            "after": {
+              "rotation": -30
+            }
+          }
+        },
+        {
+          "seq": 11,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754603126,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -30
+            },
+            "after": {
+              "rotation": -30
+            }
+          }
+        },
+        {
+          "seq": 12,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754608830,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -30
+            },
+            "after": {
+              "rotation": -30
+            }
+          }
+        },
+        {
+          "seq": 13,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754608833,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -30
+            },
+            "after": {
+              "rotation": -30
+            }
+          }
+        },
+        {
+          "seq": 14,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754608835,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -30
+            },
+            "after": {
+              "rotation": -30
+            }
+          }
+        },
+        {
+          "seq": 15,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754609275,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -30
+            },
+            "after": {
+              "rotation": -45
+            }
+          }
+        },
+        {
+          "seq": 16,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754609277,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -45
+            },
+            "after": {
+              "rotation": -45
+            }
+          }
+        },
+        {
+          "seq": 17,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754609280,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -45
+            },
+            "after": {
+              "rotation": -45
+            }
+          }
+        },
+        {
+          "seq": 18,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754609282,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -45
+            },
+            "after": {
+              "rotation": -45
+            }
+          }
+        },
+        {
+          "seq": 19,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754609283,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -45
+            },
+            "after": {
+              "rotation": -45
+            }
+          }
+        },
+        {
+          "seq": 20,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754610940,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "rotation": -45
+            },
+            "after": {
+              "rotation": -15
+            }
+          }
+        },
+        {
+          "seq": 21,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754615423,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "x": -26.84616699853615,
+              "z": 31.765765053271863
+            },
+            "after": {
+              "x": -26.728150045100442,
+              "z": 30.009944858357812
+            }
+          }
+        },
+        {
+          "seq": 22,
+          "roomId": "r-e4526141-0643-4c3f-b477-0e9244beb59b",
+          "at": 1797754620399,
+          "actorId": "u-f480ed8c-408b-4651-a555-ed285838600d",
+          "actorRole": "counselor",
+          "type": "transform",
+          "targetId": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+          "payload": {
+            "before": {
+              "x": -26.728150045100442,
+              "z": 30.009944858357812
+            },
+            "after": {
+              "x": -2.1561014801233287,
+              "z": -14.50206974842373
+            }
+          }
+        }
+      ],
+      "undo": {
+        "u-f480ed8c-408b-4651-a555-ed285838600d": [
+          {
+            "seq": 1,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "active": false
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "active": true
+              }
+            }
+          },
+          {
+            "seq": 2,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -5.158013380569982,
+                "z": -4.440971198354617
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": 1.360516589340015,
+                "z": -7.028331523292678
+              }
+            }
+          },
+          {
+            "seq": 3,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": 1.360516589340015,
+                "z": -7.028331523292678
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -22.89934825498029,
+                "z": 27.832753410482837
+              }
+            }
+          },
+          {
+            "seq": 4,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -22.89934825498029,
+                "z": 27.832753410482837
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -26.84616699853615,
+                "z": 31.765765053271863
+              }
+            }
+          },
+          {
+            "seq": 5,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": 0
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            }
+          },
+          {
+            "seq": 6,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            }
+          },
+          {
+            "seq": 7,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            }
+          },
+          {
+            "seq": 8,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            }
+          },
+          {
+            "seq": 9,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            }
+          },
+          {
+            "seq": 10,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            }
+          },
+          {
+            "seq": 11,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            }
+          },
+          {
+            "seq": 12,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            }
+          },
+          {
+            "seq": 13,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            }
+          },
+          {
+            "seq": 14,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            }
+          },
+          {
+            "seq": 15,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -30
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            }
+          },
+          {
+            "seq": 16,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            }
+          },
+          {
+            "seq": 17,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            }
+          },
+          {
+            "seq": 18,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            }
+          },
+          {
+            "seq": 19,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            }
+          },
+          {
+            "seq": 20,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -45
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "rotation": -15
+              }
+            }
+          },
+          {
+            "seq": 21,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -26.84616699853615,
+                "z": 31.765765053271863
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -26.728150045100442,
+                "z": 30.009944858357812
+              }
+            }
+          },
+          {
+            "seq": 22,
+            "inverse": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -26.728150045100442,
+                "z": 30.009944858357812
+              }
+            },
+            "forward": {
+              "kind": "set",
+              "id": "p-b843c506-77ce-43b4-b1ee-1ed9fa172d5f",
+              "patch": {
+                "x": -2.1561014801233287,
+                "z": -14.50206974842373
+              }
+            }
+          }
+        ]
+      },
+      "redo": {
+        "u-f480ed8c-408b-4651-a555-ed285838600d": []
+      }
+    }
+  ]
+}
